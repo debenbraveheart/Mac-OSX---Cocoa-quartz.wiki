@@ -1,6 +1,7 @@
 inside - (void)drawRect of a NSView
 
 {
+    
     CGContextRef ref = (CGContextRef)[[NSGraphicsContext currentContext] graphicsPort];
 
     CGContextRef refff = CreateBitmap(300,300);
